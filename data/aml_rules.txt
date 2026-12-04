@@ -1,0 +1,11 @@
+RULE AML-01: Structuring / Smurfing Near Reporting Thresholds
+Multiple transactions split into amounts just below common reporting or monitoring thresholds (for example, between 4,800 and 9,999 in a short window) or repeated round cash/transfer figures may indicate structuring to avoid scrutiny. Reviewers should check daily transaction counts, beneficiary diversity, and whether amounts are broken into smaller pieces.
+
+RULE AML-02: Rapid Pass-Through & Mule Account Activity
+Funds moving into a relatively new account (such as under 180 days old) and quickly moving out to new beneficiaries—especially with notes like "pass through", "forward", "clearing", or "unverified"—can point to pass-through or money mule behavior. Check account age, transfer velocity, and whether funds stay in the account.
+
+RULE AML-03: High-Risk Jurisdiction & Vague Payment Narratives
+Transfers referencing offshore or unverified recipients alongside vague or missing reference details (such as "misc", "no invoice ref", or urgent unbacked requests) warrant closer review. Verify invoice documentation, recipient legitimacy, and economic purpose.
+
+RULE AML-04: Legitimate Customer Lookalikes (Normal Business & Everyday Activity)
+Not every unusual-looking transfer is financial crime. Regular payroll deposits, monthly rent, utility bills, quarterly tax payments, scheduled tuition installments, and documented vendor invoices or freelance milestones often represent normal customer behavior. Small business owners may also make multiple supplier payments in a single day or split a shared family bill with clear context.

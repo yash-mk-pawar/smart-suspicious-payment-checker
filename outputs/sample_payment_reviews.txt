@@ -1,0 +1,35 @@
+=== SUSPICIOUS CASE (TXN-1565) ===
+**Review Summary: TXN-1565**
+
+**1. Risk Summary**
+
+High-risk transaction: ML Risk Score = 100.0
+
+**2. Matching Rules**
+
+* Rule AML-02: Rapid Pass-Through & Mule Account Activity (Matched)
+* Account Age (123 days) is below the threshold of 180 days.
+* Payment Note contains "Round cash deposit branch ATM", which may indicate a pass-through or money mule behavior.
+
+**3. Could This Be Normal Activity?**
+
+No, this transaction appears to be high-risk due to the ML Risk Score and matching rules. The account age is relatively new, and the payment note suggests a possible pass-through or money mule behavior.
+
+**4. Suggested Next Step**
+
+Verify the account holder's identity and review the account activity to determine if this is a legitimate customer or a potential money mule. Consider further investigation or flagging for review to ensure compliance with AML regulations.
+
+=== NORMAL CASE (TXN-1110) ===
+**Payment Alert Review Summary**
+
+**1. Risk Summary**
+The transaction has a low ML Risk Score of 0.0, indicating a low risk of financial crime. The transaction amount is within normal limits for a payroll deposit, and the account age is 1700 days, which is above the threshold for new accounts.
+
+**2. Matching Rules**
+The transaction matches Rule AML-04: Legitimate Customer Lookalikes, as it is a legitimate payroll deposit with a clear payment note. There is no indication of rapid pass-through or mule account activity, as the account age is above 180 days and the transaction note does not suggest unusual behavior.
+
+**3. Could This Be Normal Activity?**
+Yes, this transaction appears to be normal activity. The transaction amount, account age, and payment note all align with typical payroll deposit behavior. The low ML Risk Score further supports this conclusion.
+
+**4. Suggested Next Step**
+No further action is required at this time. The transaction can be considered a legitimate payroll deposit, and there is no indication of suspicious activity.

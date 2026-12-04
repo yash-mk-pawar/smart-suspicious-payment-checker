@@ -1,0 +1,601 @@
+transaction_id,amount,tx_per_day,account_age_days,is_new_beneficiary,payment_note,is_suspicious,clean_note,note_word_count,risk_keyword_hits,is_round_amount,near_threshold_flag
+TXN-1110,944.96,2,1700,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1419,2413.79,3,1504,1,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1565,9900.0,7,123,0,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1077,260.09,1,234,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1181,385.28,2,1100,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1284,1861.04,1,542,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1010,90.36,1,1589,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1469,7500.0,4,63,0,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1078,1163.13,1,937,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1349,2012.11,3,2186,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1055,2951.95,1,2495,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1118,2858.87,3,889,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1109,269.41,1,509,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1588,9900.0,4,171,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1369,245.22,1,1710,1,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1234,644.9,3,339,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1030,1953.95,1,700,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1212,2094.98,1,1513,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1184,843.96,1,2230,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1086,2341.5,2,2206,1,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1002,2349.08,1,1094,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1587,9800.0,8,156,1,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1535,9800.0,7,6,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1596,4900.0,4,51,0,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1368,646.64,1,1590,1,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1539,7500.0,4,148,1,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1072,42.53,3,1316,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1135,1051.17,1,1701,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1556,9800.0,6,156,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1437,2634.41,1,2223,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1595,7500.0,8,69,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1163,1726.08,1,938,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1082,1075.6,3,1965,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1257,2234.89,2,217,1,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1192,2883.83,1,884,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1453,9500.0,4,43,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1132,405.57,1,514,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1515,7500.0,7,126,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1441,3157.58,2,2129,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1275,1617.31,2,2069,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1364,3014.15,2,1048,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1029,172.48,1,915,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1506,9900.0,4,131,0,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1570,9500.0,5,102,1,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1024,1473.02,1,1567,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1182,2960.9,1,519,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1473,9800.0,6,145,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1104,2906.52,2,351,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1063,1157.69,2,2025,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1490,9800.0,4,49,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1245,2972.41,1,1398,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1248,3084.49,1,349,1,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1101,2045.6,2,310,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1555,9500.0,8,27,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1591,9500.0,8,169,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1356,109.17,3,2384,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1209,535.57,1,951,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1165,2677.09,3,1477,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1137,2257.09,1,906,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1195,1133.74,2,1143,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1076,2473.78,1,277,1,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1176,2218.73,1,876,1,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1329,811.55,1,910,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1536,9900.0,4,97,1,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1548,8800.0,7,59,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1070,2476.88,1,1499,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1561,9800.0,7,150,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1589,4950.0,6,38,0,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,0,1
+TXN-1081,2003.97,3,1492,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1316,1323.43,2,1436,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1304,2330.34,1,1728,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1006,209.42,1,693,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1423,1594.78,1,1595,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1374,251.02,1,972,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1429,396.69,1,771,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1537,4900.0,8,170,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1312,105.49,1,854,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1238,2074.37,2,759,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1559,4950.0,8,25,0,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,0,1
+TXN-1432,1987.84,1,2319,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1286,1503.27,1,1373,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1426,1426.86,2,1291,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1598,9800.0,6,23,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1361,2067.44,2,1742,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1073,2614.09,2,366,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1039,1422.48,2,254,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1155,793.53,1,195,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1218,2087.58,1,1116,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1370,344.97,2,749,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1210,1767.23,1,1774,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1235,2318.79,1,960,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1546,9500.0,4,167,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1060,1259.05,1,881,1,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1300,189.09,1,1727,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1259,333.54,2,1379,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1280,2850.77,1,1465,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1228,2857.25,3,1776,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1011,3104.46,1,886,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1412,3043.18,1,1523,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1083,226.8,1,930,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1090,404.71,3,1704,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1208,41.07,1,2453,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1538,9800.0,8,135,0,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1335,154.31,3,653,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1079,392.88,2,585,1,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1434,292.04,2,1115,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1140,3080.77,1,1114,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1281,1098.13,2,395,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1268,1166.38,1,1317,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1414,2031.08,1,1569,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1199,2501.1,1,2288,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1464,9900.0,6,45,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1575,4900.0,5,45,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1584,9500.0,4,104,0,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1371,82.85,1,1113,1,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1399,2420.67,1,1943,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1340,1585.88,1,895,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1148,188.45,1,310,1,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1494,7500.0,4,157,0,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,1,1
+TXN-1439,283.28,1,2452,1,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1145,142.12,1,1362,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1009,2273.13,1,925,1,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1375,1037.75,3,971,1,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1523,9500.0,8,79,0,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1188,1706.64,1,325,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1131,730.19,3,570,1,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1572,4950.0,4,160,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,0,1
+TXN-1298,2002.68,3,768,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1586,4900.0,8,165,0,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1446,3155.55,1,1889,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1084,1012.37,2,1942,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1592,9800.0,7,11,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1177,1252.88,2,451,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1153,1579.01,1,1552,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1452,9500.0,5,94,0,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1196,2329.91,1,2414,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1075,2339.6,1,1513,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1092,2440.49,1,1220,1,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1296,2469.73,1,1754,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1068,261.7,3,208,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1015,607.31,1,2488,1,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1204,1950.41,1,1505,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1158,779.5,1,1311,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1088,2841.9,1,2428,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1497,7500.0,4,91,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1117,617.36,1,1688,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1382,2021.89,1,1860,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1405,2868.29,1,1547,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1033,3037.71,1,1961,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1000,1214.16,2,2378,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1593,8800.0,4,169,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1531,7500.0,8,7,0,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1353,542.32,1,2180,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1332,70.7,1,1097,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1534,9900.0,6,121,0,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1244,74.07,1,1167,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1022,952.56,1,2070,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1440,294.36,2,1948,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1116,2576.66,1,1930,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1089,1524.28,1,333,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1365,1250.88,1,263,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1211,2221.77,3,1787,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1018,1396.43,1,1459,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1407,59.41,1,574,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1320,1768.79,1,751,1,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1144,929.37,2,1476,1,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1289,1900.9,1,879,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1274,1648.51,1,1771,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1541,7500.0,4,44,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1360,1257.44,3,1153,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1250,959.88,1,1666,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1287,1747.9,2,535,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1528,4950.0,5,125,0,Immediate pass through clearing,1,immediate pass through clearing,4,2,0,1
+TXN-1400,352.42,1,700,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1167,617.2,1,2094,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1054,1923.33,2,789,1,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1493,9800.0,8,12,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1046,1014.68,1,1581,1,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1093,1807.06,2,1844,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1264,2810.66,1,1891,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1108,751.43,2,1220,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1272,2777.95,1,2342,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1599,4900.0,7,161,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1479,9900.0,6,50,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1436,256.02,2,421,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1383,2810.97,1,699,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1380,400.17,1,1263,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1462,9800.0,4,41,0,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1394,1107.05,1,557,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1265,2376.94,3,975,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1480,9500.0,7,49,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1517,8800.0,7,45,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1069,3158.37,1,328,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1231,1620.87,1,2289,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1403,2649.0,2,1193,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1278,2253.74,1,1952,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1472,9800.0,6,43,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1350,1622.46,2,1633,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1509,9900.0,6,151,0,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1149,909.7,1,1374,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1124,748.69,2,226,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1428,1139.16,1,1875,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1465,8800.0,7,21,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1185,2120.45,1,1345,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1227,1273.09,1,1956,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1291,143.58,1,2360,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1247,3094.13,1,1535,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1290,121.84,1,2234,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1249,2733.31,1,700,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1443,1201.79,1,1097,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1551,4900.0,6,66,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1552,9900.0,5,53,1,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,1,1
+TXN-1550,9800.0,4,105,1,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,1,1
+TXN-1114,2036.06,1,518,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1203,2877.91,2,1643,1,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1141,824.41,1,581,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1338,1530.5,1,866,1,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1007,2775.11,1,2100,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1521,9900.0,8,109,1,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,1,1
+TXN-1019,949.65,3,1937,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1172,1650.9,1,656,1,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1451,4950.0,7,101,1,Hold and forward funds today,1,hold and forward funds today,5,1,0,1
+TXN-1056,305.96,3,1952,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1301,1712.05,3,474,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1336,2741.09,1,2437,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1450,9500.0,6,128,1,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1322,2121.13,1,2264,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1310,1418.73,1,879,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1049,611.91,3,521,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1344,1290.25,1,1210,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1025,2517.93,3,1483,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1442,1213.31,2,2343,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1220,2112.92,1,2091,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1483,9500.0,5,112,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1540,4950.0,8,98,1,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,0,1
+TXN-1042,134.18,1,1559,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1416,955.94,1,345,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1261,3168.42,1,1093,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1408,2899.59,1,1267,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1277,2088.64,2,2176,1,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1569,4900.0,5,112,1,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1381,2237.14,1,1164,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1411,3041.45,1,2193,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1154,3154.44,1,1100,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1126,2622.2,1,1219,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1309,884.89,2,539,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1519,8800.0,5,6,0,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1445,3032.51,1,269,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1174,2073.42,1,424,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1031,566.41,2,416,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1113,2590.78,1,395,1,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1023,1188.2,2,1703,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1173,744.12,1,497,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1557,9800.0,7,42,1,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,1,1
+TXN-1066,472.43,1,1574,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1057,647.25,2,2220,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1321,2293.84,2,1425,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1222,322.42,1,233,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1017,1691.1,2,1113,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1299,295.98,1,2192,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1255,1792.84,3,1163,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1305,3123.33,2,1870,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1573,4950.0,4,176,1,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,0,1
+TXN-1190,320.6,1,472,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1318,521.69,1,1173,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1527,9800.0,6,122,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1271,2597.11,1,497,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1094,2472.82,1,1420,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1180,1107.89,2,445,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1331,2431.16,1,1220,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1328,1357.23,2,1445,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1311,274.1,1,627,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1005,520.28,1,261,1,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1045,2128.51,1,1880,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1398,2409.02,1,2055,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1576,8800.0,4,67,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1468,8800.0,6,55,0,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1016,990.97,1,984,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1048,1760.81,3,1802,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1579,9900.0,5,79,1,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1487,4900.0,6,113,0,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1003,1925.74,3,1751,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1486,9800.0,6,76,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1438,2267.32,1,181,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1362,1479.95,1,1168,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1433,346.06,1,893,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1302,1741.52,1,2165,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1225,799.67,3,1223,1,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1026,658.96,1,772,1,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1424,207.75,1,958,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1263,1670.7,1,216,1,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1050,3103.43,2,2254,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1229,2028.87,2,2094,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1037,335.11,1,2256,1,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1157,2443.14,1,1629,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1237,102.2,1,2210,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1574,9500.0,4,83,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1175,578.61,1,927,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1514,9800.0,4,80,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1357,1884.84,3,1278,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1194,1101.42,1,578,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1503,8800.0,7,150,1,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1578,4900.0,7,108,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1511,9900.0,6,172,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1067,2571.98,2,973,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1319,819.52,2,1615,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1168,154.46,2,993,1,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1367,2899.49,1,2156,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1162,2036.46,1,430,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1193,2035.1,1,2178,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1152,485.04,1,218,1,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1501,9500.0,8,88,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1346,2041.42,3,1086,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1485,4900.0,6,80,0,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1333,393.53,1,1065,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1103,1639.71,1,287,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1390,3169.85,1,1139,1,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1074,2269.27,2,1430,1,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1422,314.58,1,281,1,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1577,7500.0,8,27,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1119,1737.41,1,1403,1,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1396,2750.46,1,2433,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1409,314.84,1,251,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1481,9500.0,4,5,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1207,2131.62,1,2048,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1334,171.06,1,201,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1352,2116.35,1,695,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1341,1528.27,1,942,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1404,1041.16,1,296,1,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1008,1933.54,1,2119,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1377,98.89,1,1474,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1036,992.15,1,621,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1139,3110.41,1,1169,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1253,1031.23,1,1598,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1303,2048.84,1,1427,1,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1542,9500.0,7,6,1,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1059,1057.92,2,1888,1,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1111,536.88,1,191,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1363,1757.33,3,200,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1354,249.06,1,218,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1262,469.77,1,633,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1525,9800.0,7,146,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1297,710.23,1,2309,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1150,2908.74,1,362,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1266,2238.02,2,1152,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1518,9500.0,7,171,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1530,7500.0,8,32,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1038,2197.44,3,984,1,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1431,2442.8,2,1289,1,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1307,1050.39,1,1436,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1198,2841.5,2,2008,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1355,2064.68,2,1066,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1146,1960.37,2,2415,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1470,4950.0,6,171,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,0,1
+TXN-1532,9900.0,7,88,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1147,1621.01,1,1301,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1420,2538.26,1,908,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1348,1214.4,2,749,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1325,2367.82,1,1399,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1513,9800.0,6,117,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1123,374.41,1,1741,1,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1502,7500.0,8,86,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1096,1684.68,1,1118,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1143,980.29,1,794,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1239,587.33,1,2113,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1425,1769.75,1,393,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1097,1382.44,2,1819,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1324,3056.7,2,457,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1279,2551.64,1,1492,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1293,1168.61,1,1005,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1477,8800.0,6,81,0,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1122,1034.66,1,668,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1183,2810.55,1,568,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1202,538.17,1,986,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1323,913.79,1,1168,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1246,1384.48,1,1100,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1512,4950.0,4,88,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,0,1
+TXN-1457,9800.0,8,111,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1478,9500.0,6,131,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1499,4900.0,6,179,1,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1529,4950.0,8,43,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,0,1
+TXN-1388,2408.2,1,2426,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1125,1381.07,3,957,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1581,9500.0,6,164,1,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1223,1192.5,1,906,1,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1342,574.92,1,1430,1,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1053,2866.08,2,347,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1219,2721.28,1,2486,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1129,1646.62,1,1997,1,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1543,9800.0,6,85,1,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1393,2490.11,3,1739,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1447,2416.98,2,2349,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1545,4900.0,5,16,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1395,2980.15,1,706,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1566,9500.0,8,77,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1402,1629.18,1,1196,1,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1386,920.46,3,1889,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1580,9800.0,6,52,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1294,428.42,1,1234,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1500,9800.0,7,179,0,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1482,4950.0,4,172,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,0,1
+TXN-1415,1448.81,1,786,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1112,2976.79,1,1521,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1179,461.63,1,1442,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1421,2532.04,1,2223,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1467,8800.0,5,25,1,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,1,1
+TXN-1449,290.11,1,285,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1373,2193.55,1,2035,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1314,2679.24,1,1529,1,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1151,785.61,1,543,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1582,7500.0,7,61,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1233,1588.74,2,182,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1306,1664.25,1,1316,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1549,9800.0,7,49,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1164,311.67,2,1984,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1317,575.21,2,1427,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1136,1672.16,1,1006,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1410,1038.82,2,453,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1197,2873.33,2,2221,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1568,4950.0,7,34,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,0,1
+TXN-1258,1834.94,1,1454,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1232,1856.67,1,2443,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1115,2791.89,1,1979,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1120,2588.62,1,1292,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1488,8800.0,5,16,0,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1376,2707.48,1,1989,1,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1384,2358.85,1,770,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1224,867.02,1,1724,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1567,9800.0,6,126,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1456,9500.0,4,110,0,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1347,168.84,1,2306,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1127,2757.82,3,890,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1590,4950.0,6,160,0,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,0,1
+TXN-1285,139.12,2,1896,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1553,4950.0,7,131,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,0,1
+TXN-1043,2912.09,1,220,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1107,2423.87,1,1816,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1564,4900.0,7,177,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1444,2605.64,2,2421,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1133,1096.93,1,808,1,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1495,7500.0,6,95,1,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,1,1
+TXN-1044,846.63,1,2261,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1169,1901.09,2,208,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1065,1748.06,1,872,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1283,323.39,1,1884,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1085,1057.46,3,544,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1242,2929.69,1,1820,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1186,2619.68,1,555,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1326,1785.07,1,2067,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1159,2337.09,2,490,1,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1012,2668.01,2,650,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1035,2591.66,3,2231,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1028,1905.92,3,307,1,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1170,2176.27,1,1137,1,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1142,1603.76,1,1646,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1236,916.45,1,1072,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1463,9900.0,4,53,0,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,1,1
+TXN-1496,7500.0,7,178,1,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1221,1829.38,2,1976,1,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1544,9800.0,4,173,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1095,1592.8,1,240,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1051,2486.05,1,825,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1240,3010.96,1,1560,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1507,8800.0,7,168,1,Round cash deposit branch ATM,1,round cash deposit branch atm,5,1,1,1
+TXN-1351,2744.36,1,917,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1516,4950.0,6,147,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,0,1
+TXN-1178,2999.12,1,1951,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1460,9800.0,7,13,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1526,4900.0,6,55,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1041,1597.19,1,2269,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1554,7500.0,8,157,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1522,4900.0,4,55,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1206,347.17,1,1265,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1392,1206.16,1,872,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1282,1217.48,2,2319,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1358,3010.23,1,2003,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1397,1387.06,3,1439,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1254,563.14,1,1134,1,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1217,2395.11,1,2445,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1004,520.36,1,1488,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1256,2997.29,1,1154,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1563,7500.0,7,103,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1533,9500.0,8,159,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1430,479.0,1,1513,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1100,124.79,1,1242,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1226,3114.31,1,2093,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1448,1219.62,1,322,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1547,4950.0,8,69,1,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,0,1
+TXN-1571,8800.0,6,36,0,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1213,737.06,1,1064,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1359,1852.13,1,1890,1,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1171,77.67,1,2212,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1098,105.71,1,2269,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1292,2636.76,2,736,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1215,778.27,1,405,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1061,886.53,1,1779,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1406,1260.72,1,763,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1047,1676.22,1,767,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1032,231.54,1,1484,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1417,1068.51,1,1747,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1267,2255.39,3,772,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1327,1967.21,2,663,1,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1200,2063.45,1,1118,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1134,3018.74,1,316,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1027,1657.69,1,2286,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1524,4900.0,4,14,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1505,8800.0,4,165,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1230,2548.53,2,1029,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1489,9900.0,6,165,1,Gift transfer split multiple accounts,1,gift transfer split multiple accounts,5,1,1,1
+TXN-1260,1977.65,2,1805,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1378,2610.94,2,2435,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1288,934.77,1,370,1,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1418,2160.25,2,2238,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1391,1335.06,2,2143,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1498,9500.0,7,162,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1138,1179.52,1,1680,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1062,2656.24,3,309,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1471,4950.0,6,45,1,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,0,1
+TXN-1128,47.07,1,580,1,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1583,8800.0,5,122,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1520,9500.0,4,33,1,Unverified agent payout urgent,1,unverified agent payout urgent,4,2,1,1
+TXN-1064,916.97,1,1566,1,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1014,602.29,3,1735,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1156,2159.03,1,672,1,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1040,412.47,1,2355,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1492,9900.0,7,107,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1379,919.89,1,1787,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1187,1787.76,1,2213,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1216,1058.14,1,1004,1,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1052,3007.91,1,910,1,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1337,2259.11,1,883,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1295,1683.12,2,605,1,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1251,1247.69,1,219,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1461,4900.0,7,92,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1455,9500.0,6,66,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1597,9800.0,4,152,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1269,957.15,2,1504,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1201,292.14,1,889,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1161,2032.57,2,725,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1401,2890.61,2,1881,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1476,4950.0,8,143,1,Hold and forward funds today,1,hold and forward funds today,5,1,0,1
+TXN-1105,816.5,1,1638,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1389,2586.7,1,528,1,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1001,3043.52,1,326,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1558,7500.0,4,32,0,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1080,2765.35,2,2296,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1205,54.2,1,190,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1034,3090.88,1,1481,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1508,9900.0,4,86,1,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1427,2843.46,2,1756,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1454,9900.0,8,89,1,Consulting fee no invoice ref,1,consulting fee no invoice ref,5,0,1,1
+TXN-1366,3076.78,1,1862,1,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1091,2289.55,1,2300,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1339,335.62,3,464,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1345,1980.32,2,208,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1241,3053.72,1,1470,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1013,699.18,1,575,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1315,2234.72,1,765,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1387,588.37,1,2215,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1273,2924.54,2,1526,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1166,1043.48,1,1811,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1594,8800.0,8,60,1,Hold and forward funds today,1,hold and forward funds today,5,1,1,1
+TXN-1484,7500.0,4,23,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1585,9500.0,4,128,0,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1504,4900.0,4,72,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1243,1200.25,1,1131,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1562,4950.0,7,168,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,0,1
+TXN-1189,792.88,1,2161,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1475,9800.0,7,151,0,Misc personal loan cash return,1,misc personal loan cash return,5,2,1,1
+TXN-1510,7500.0,8,160,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1058,168.6,3,634,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1474,7500.0,5,15,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1560,9900.0,6,111,1,Split transfer below limit urgent,1,split transfer below limit urgent,5,4,1,1
+TXN-1252,2727.36,1,1740,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1021,467.89,3,1256,0,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1313,3081.41,2,1187,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1459,9800.0,7,130,1,Rapid transfer new offshore beneficiary,1,rapid transfer new offshore beneficiary,5,1,1,1
+TXN-1160,1192.71,1,918,0,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1276,2559.59,1,2267,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1191,2873.66,1,611,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1385,2576.05,1,1230,1,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1413,1845.67,1,517,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1491,9500.0,7,94,1,Urgent cash split transfer part 1,1,urgent cash split transfer part 1,6,3,1,1
+TXN-1343,1402.48,1,1127,1,Vendor invoice 4021 office supplies,0,vendor invoice 4021 office supplies,5,0,0,0
+TXN-1308,2549.72,2,2244,0,Family dinner split reimbursement,0,family dinner split reimbursement,4,1,0,0
+TXN-1130,1350.28,1,429,0,Quarterly tax payment receipt,0,quarterly tax payment receipt,4,0,0,0
+TXN-1099,367.56,2,204,0,Salary payroll deposit Acme Corp,0,salary payroll deposit acme corp,5,0,0,0
+TXN-1372,324.86,1,2160,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1087,2049.24,1,661,0,Medical insurance monthly premium,0,medical insurance monthly premium,4,0,0,0
+TXN-1458,4950.0,8,58,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,0,1
+TXN-1330,1155.21,2,2419,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1214,2286.17,1,1569,0,Weekly grocery and household spend,0,weekly grocery and household spend,5,0,0,0
+TXN-1466,4900.0,8,92,1,Immediate pass through clearing,1,immediate pass through clearing,4,2,1,1
+TXN-1121,2870.09,2,1471,0,Tuition fee installment semester 2,0,tuition fee installment semester 2,5,0,0,0
+TXN-1020,1967.63,1,1084,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1071,655.92,1,2238,1,Electricity and internet utility bill,0,electricity and internet utility bill,5,0,0,0
+TXN-1106,1327.97,1,281,0,Freelance web design milestone 2,0,freelance web design milestone 2,5,0,0,0
+TXN-1270,2594.72,3,2451,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1435,2250.58,1,2131,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0
+TXN-1102,1023.08,1,1432,0,Monthly apartment rent transfer,0,monthly apartment rent transfer,4,0,0,0

@@ -1,0 +1,17 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# Local Vector Store & Generated Binary Artifacts
+chroma_db/
+outputs/*.pkl
+
+# Environment & OS Files
+.env
+.DS_Store
+Thumbs.db
